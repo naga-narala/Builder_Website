@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Raj Homes</title>
+  <desc id="desc">Gold monogram icon on dark background</desc>
+  <rect width="64" height="64" rx="8" fill="#0A0A0A"/>
+  <path d="M11 40L32 16l21 24" fill="none" stroke="#C9A84C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 40V49h11V38h6v11h11V40" fill="none" stroke="#C9A84C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

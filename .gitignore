@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local dev overrides
+*.local
+.env
+.env.*
+
+# OS thumbnails
+Thumbs.db
+ehthumbs.db
+
+# Node (if a build tool is ever added)
+node_modules/
+npm-debug.log*
+
+# Build output (if a build step is ever added)
+dist/
+build/

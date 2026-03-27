@@ -5,9 +5,45 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Raj Homes — Custom Home Builders Melbourne</title>
 <meta name="description" content="Raj Homes delivers bespoke custom homes and house & land packages across Melbourne. Built with precision, finished with care.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0A0A0A">
+<meta name="author" content="Raj Homes">
+<link rel="canonical" href="https://rajhomes.com.au/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Raj Homes — Custom Home Builders Melbourne">
+<meta property="og:description" content="Bespoke custom homes and house & land packages across Melbourne, built with precision and care.">
+<meta property="og:url" content="https://rajhomes.com.au/">
+<meta property="og:image" content="https://rajhomes.com.au/Hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Raj Homes — Custom Home Builders Melbourne">
+<meta name="twitter:description" content="Bespoke custom homes and house & land packages across Melbourne, built with precision and care.">
+<meta name="twitter:image" content="https://rajhomes.com.au/Hero.jpg">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="format-detection" content="telephone=no">
+<link rel="preload" as="image" href="/Hero.jpg" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Raj Homes",
+  "url": "https://rajhomes.com.au/",
+  "telephone": "+61-1300-724-667",
+  "image": "https://rajhomes.com.au/Hero.jpg",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Melbourne",
+    "addressRegion": "VIC",
+    "addressCountry": "AU"
+  },
+  "areaServed": "Melbourne"
+}
+</script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
@@ -30,6 +66,9 @@ body{background:var(--black);color:var(--white);font-family:var(--font-b);font-s
 a{text-decoration:none;color:inherit}
 img{display:block;max-width:100%}
 button{cursor:pointer;font-family:var(--font-b)}
+
+.skip-link{position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden}
+.skip-link:focus{left:16px;top:16px;width:auto;height:auto;z-index:9999;background:var(--gold);color:var(--black);padding:10px 14px;border-radius:2px;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 
 /* ── SCROLL ANIMATE ── */
 [data-a]{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
@@ -350,8 +389,10 @@ button{cursor:pointer;font-family:var(--font-b)}
   .footer-col-title{font-size:10px}
 }
 </style>
+<noscript><style>[data-a]{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
+<a href="#mainContent" class="skip-link">Skip to content</a>
 
 <!-- NAV -->
 <nav class="nav" id="mainNav">
@@ -364,9 +405,9 @@ button{cursor:pointer;font-family:var(--font-b)}
     <li><a href="#about">About</a></li>
   </ul>
   <a href="#contact" class="btn btn-gold" style="display:none" id="navCta">Get Started</a>
-  <div class="nav-mob-toggle" id="navToggle" aria-label="Open menu">
+  <button type="button" class="nav-mob-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobNav">
     <span></span><span></span><span></span>
-  </div>
+  </button>
 </nav>
 
 <!-- MOBILE NAV -->
@@ -385,8 +426,9 @@ button{cursor:pointer;font-family:var(--font-b)}
 </div>
 
 <!-- HERO -->
+<main id="mainContent">
 <section class="hero">
-  <img src="Hero.jpg" alt="Raj Homes — luxury custom builds" class="hero-bg" fetchpriority="high">
+  <img src="/Hero.jpg" alt="Raj Homes — luxury custom builds" class="hero-bg" fetchpriority="high" decoding="async">
   <div class="hero-overlay"></div>
   <div class="hero-content">
     <div class="eyebrow" data-a>Custom Home Builders · Melbourne</div>
@@ -767,6 +809,7 @@ button{cursor:pointer;font-family:var(--font-b)}
     </div>
   </div>
 </section>
+</main>
 
 <!-- FOOTER -->
 <footer class="footer">
@@ -820,7 +863,7 @@ button{cursor:pointer;font-family:var(--font-b)}
     </div>
   </div>
   <div class="footer-bottom">
-    <p class="footer-copy">© 2025 Raj Homes Pty Ltd · Registered Building Practitioner #CDB-U 12345 · <a href="#">VBA Licence</a></p>
+    <p class="footer-copy">© 2026 Raj Homes Pty Ltd · Registered Building Practitioner #CDB-U 12345 · <a href="#">VBA Licence</a></p>
     <div class="footer-legal">
       <a href="#">Privacy Policy</a>
       <a href="#">Terms of Use</a>
@@ -848,6 +891,7 @@ const mobNav = document.getElementById('mobNav');
 const mobClose = document.getElementById('mobNavClose');
 
 function openMobNav(){
+  if(!mobNav || !toggle) return;
   mobNav.classList.add('open');
   toggle.classList.add('is-open');
   toggle.setAttribute('aria-expanded', 'true');
@@ -855,6 +899,7 @@ function openMobNav(){
   document.body.style.overflow = 'hidden';
 }
 function closeMobNav(){
+  if(!mobNav || !toggle) return;
   mobNav.classList.remove('open');
   toggle.classList.remove('is-open');
   toggle.setAttribute('aria-expanded', 'false');
@@ -862,19 +907,25 @@ function closeMobNav(){
   document.body.style.overflow = '';
 }
 
-toggle.addEventListener('click', () => {
-  mobNav.classList.contains('open') ? closeMobNav() : openMobNav();
-});
-mobClose.addEventListener('click', closeMobNav);
-mobNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobNav));
-// Close when tapping the dark overlay background
-mobNav.addEventListener('click', (e) => { if(e.target === mobNav) closeMobNav(); });
+if(toggle && mobNav && mobClose){
+  toggle.addEventListener('click', () => {
+    mobNav.classList.contains('open') ? closeMobNav() : openMobNav();
+  });
+  mobClose.addEventListener('click', closeMobNav);
+  mobNav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMobNav));
+  // Close when tapping the dark overlay background
+  mobNav.addEventListener('click', (e) => { if(e.target === mobNav) closeMobNav(); });
+}
 
 // Scroll animations
-const obs = new IntersectionObserver((entries) => {
-  entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('vis'); obs.unobserve(e.target); }});
-}, {threshold: 0.12});
-document.querySelectorAll('[data-a]').forEach(el => obs.observe(el));
+if('IntersectionObserver' in window){
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('vis'); obs.unobserve(e.target); }});
+  }, {threshold: 0.12});
+  document.querySelectorAll('[data-a]').forEach(el => obs.observe(el));
+} else {
+  document.querySelectorAll('[data-a]').forEach(el => el.classList.add('vis'));
+}
 
 // Design filters
 document.querySelectorAll('.filter-tab').forEach(tab => {
