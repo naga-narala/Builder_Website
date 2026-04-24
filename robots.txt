@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rajhomes.com.au/sitemap.xml
+Sitemap: https://stellarhomesgroup.com.au/sitemap.xml
